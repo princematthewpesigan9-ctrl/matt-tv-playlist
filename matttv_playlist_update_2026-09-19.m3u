@@ -880,6 +880,15 @@ http://122.53.138.32:8000/dwbr.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/PG5RgCjKLe.png" group-title="MUSIC",106.7 Energy FM
 http://ph-icecast.eradioportal.com:8000/energyfm_manila
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ad/Barangay_LS_97.1_logo_2023.png" group-title="Ph Live Radio",97.1 Barangay LS Manila
+https://stream.zeno.fm/w9urfkscmowuv
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://philippines.mom-gmr.org/uploads/tx_lfrogmom/media/1024-167_import.jpg" group-title="Ph Live Radio",DZRH 666 Manila
+https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/DZMM_Radyo_Patrol_630_logo_%282025%29.jpg" group-title="Ph Live Radio",DZMM Radyo Patrol 630
+http://209.126.124.126:8852/stream
+
 **********WORLDWIDE**********
 
 #EXTINF:-1 group-title="WORLDWIDE" tvg-id="" tvg-logo="https://i.imgur.com/Nd9gqA2.png",K+
@@ -1049,7 +1058,6 @@ http://122.53.138.32:8000/dwbr.mp3
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/PG5RgCjKLe.png" group-title="Ph Live Radio",106.7 Energy FM
 http://ph-icecast.eradioportal.com:8000/energyfm_manila
-
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ad/Barangay_LS_97.1_logo_2023.png" group-title="Ph Live Radio",97.1 Barangay LS Manila
 https://stream.zeno.fm/w9urfkscmowuv
